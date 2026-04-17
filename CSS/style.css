@@ -63,7 +63,10 @@ nav ul {
 
 
 .right img {
-    width: 32.6%;
+    width: 33%;
+    float: left;
+
+    margin: 0.15%;
 }
 
 .far-galaxy {
