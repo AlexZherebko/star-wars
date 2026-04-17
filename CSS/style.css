@@ -2,6 +2,7 @@
 
 * {
     margin: 0;
+    padding: 0;
 }
 
 body {
@@ -55,12 +56,14 @@ nav ul {
     border-radius: 0 0 16px 16px;
 }
 
-.right table {
-    width: 100%;
+.right h2{
+    text-align: center;
 }
 
+
+
 .right img {
-    width: 100%;
+    width: 32.6%;
 }
 
 .far-galaxy {
